@@ -37,6 +37,10 @@
 
 ## Other Projects
 
+<a href="https://github.com/nullromo/memaudit">
+  <img src="https://github-readme-stats-one-taupe-93.vercel.app/api/pin/?username=nullromo&repo=memaudit" />
+</a>
+<br />
 <a href="https://github.com/nullromo/mtg-spoiler-notifier">
   <img src="https://github-readme-stats-one-taupe-93.vercel.app/api/pin/?username=nullromo&repo=mtg-spoiler-notifier" />
 </a>
